@@ -8,7 +8,7 @@
   "issues": [
     {
       "rule_id": "js/incomplete-sanitization",
-      "rule_index": 9,
+      "rule_index": 51,
       "level": "warning",
       "message": "This replaces only the first occurrence of '*'.",
       "file": "src/index.js",
@@ -21,47 +21,8 @@
       "properties": {}
     },
     {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import-external-named/input/index.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 37
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import b.",
-      "file": "test/samples/import-external-named-as/input/index.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 47
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import b.",
-      "file": "test/samples/import-external-named-as-conflict/input/index.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 47
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/unreachable-method-overloads",
-      "rule_index": 115,
+      "rule_index": 160,
       "level": "warning",
       "message": "This overload of constructor() is unreachable, the [previous](1) overload will always be selected.",
       "file": "test/samples/shadowing/output/index.d.ts",
@@ -75,7 +36,7 @@
     },
     {
       "rule_id": "js/unreachable-method-overloads",
-      "rule_index": 115,
+      "rule_index": 160,
       "level": "warning",
       "message": "This overload of constructor() is unreachable, the [previous](1) overload will always be selected.",
       "file": "test/samples/shadowing/output%20%5E6.0/index.d.ts",
@@ -83,6 +44,45 @@
         "startLine": 5,
         "startColumn": 3,
         "endColumn": 17
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import-external-named/input/index.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 37
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import b.",
+      "file": "test/samples/import-external-named-as/input/index.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 47
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import b.",
+      "file": "test/samples/import-external-named-as-conflict/input/index.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 47
       },
       "kind": "notApplicable",
       "properties": {}

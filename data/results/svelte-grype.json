@@ -52,28 +52,6 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "brace-expansion",
-      "current_version": "2.0.2",
-      "vuln_id": "GHSA-f886-m6hf-6m8v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "serialize-javascript",
-      "current_version": "6.0.2",
-      "vuln_id": "GHSA-qj8w-gfj5-8c6v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "yaml",
       "current_version": "1.10.2",
       "vuln_id": "GHSA-48c2-rrv3-qjmp",
@@ -151,12 +129,34 @@
       "type": "vulnerability"
     },
     {
+      "package_name": "brace-expansion",
+      "current_version": "2.0.2",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
       "package_name": "flatted",
       "current_version": "3.2.9",
       "vuln_id": "GHSA-25h7-pfq9-p65f",
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "serialize-javascript",
+      "current_version": "6.0.2",
+      "vuln_id": "GHSA-qj8w-gfj5-8c6v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -198,6 +198,6 @@
   "grype_metadata": {
     "grype_version": "unknown",
     "db_location": "",
-    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/svelte"
+    "scanned_path": "/workspaces/CiberSeg-T3/data/repos/svelte"
   }
 }

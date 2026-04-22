@@ -7,260 +7,8 @@
   },
   "issues": [
     {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable w2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test01-input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable r2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test01-input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test01-input.js",
-      "region": {
-        "startLine": 9,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable w2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test02-input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable r2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test02-input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test02-input.js",
-      "region": {
-        "startLine": 9,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable w2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test03-input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable r2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test03-input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test03-input.js",
-      "region": {
-        "startLine": 9,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable w2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test04-input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable r2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test04-input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test04-input.js",
-      "region": {
-        "startLine": 9,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable w1.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable w2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable r1.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
-      "region": {
-        "startLine": 7,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable r2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
-      "region": {
-        "startLine": 10,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d1.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
-      "region": {
-        "startLine": 11,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d2.",
-      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
-      "region": {
-        "startLine": 14,
-        "startColumn": 7,
-        "endColumn": 9
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This negation always evaluates to true.",
       "file": "packages/eslint-plugin-svelte/src/rules/infinite-reactive-loop.ts",
@@ -274,7 +22,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This negation always evaluates to true.",
       "file": "packages/eslint-plugin-svelte/src/rules/infinite-reactive-loop.ts",
@@ -288,7 +36,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This use of variable 'range' always evaluates to false.",
       "file": "packages/eslint-plugin-svelte/src/utils/css-utils/style-attribute.ts",
@@ -301,8 +49,260 @@
       "properties": {}
     },
     {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable w2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test01-input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable r2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test01-input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test01-input.js",
+      "region": {
+        "startLine": 9,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable w2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test02-input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable r2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test02-input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test02-input.js",
+      "region": {
+        "startLine": 9,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable w2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test03-input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable r2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test03-input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test03-input.js",
+      "region": {
+        "startLine": 9,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable w2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test04-input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable r2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test04-input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/invalid/test04-input.js",
+      "region": {
+        "startLine": 9,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable w1.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable w2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable r1.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
+      "region": {
+        "startLine": 7,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable r2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
+      "region": {
+        "startLine": 10,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d1.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
+      "region": {
+        "startLine": 11,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d2.",
+      "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/no-store-async/valid/test01-input.js",
+      "region": {
+        "startLine": 14,
+        "startColumn": 7,
+        "endColumn": 9
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
       "rule_id": "js/missing-space-in-concatenation",
-      "rule_index": 159,
+      "rule_index": 185,
       "level": "warning",
       "message": "This string appears to be missing a space after 'TSImportEqualsDeclaration,'.",
       "file": "packages/eslint-plugin-svelte/src/rules/indent-helpers/ts.ts",
@@ -316,7 +316,7 @@
     },
     {
       "rule_id": "js/missing-space-in-concatenation",
-      "rule_index": 159,
+      "rule_index": 185,
       "level": "warning",
       "message": "This string appears to be missing a space after 'TSEnumMember,'.",
       "file": "packages/eslint-plugin-svelte/src/rules/indent-helpers/ts.ts",
@@ -330,7 +330,7 @@
     },
     {
       "rule_id": "js/missing-space-in-concatenation",
-      "rule_index": 159,
+      "rule_index": 185,
       "level": "warning",
       "message": "This string appears to be missing a space after 'TSMethodSignature,'.",
       "file": "packages/eslint-plugin-svelte/src/rules/indent-helpers/ts.ts",
@@ -344,7 +344,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -358,7 +358,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -372,7 +372,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -386,7 +386,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -400,7 +400,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -414,7 +414,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -428,7 +428,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -442,7 +442,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -456,7 +456,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -470,7 +470,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -484,7 +484,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -498,7 +498,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -512,7 +512,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "packages/eslint-plugin-svelte/tests/fixtures/rules/derived-has-same-inputs-outputs/invalid/test01-input.js",
@@ -526,7 +526,7 @@
     },
     {
       "rule_id": "js/unneeded-defensive-code",
-      "rule_index": 169,
+      "rule_index": 192,
       "level": "warning",
       "message": "This guard always evaluates to true.",
       "file": "packages/eslint-plugin-svelte/src/rules/no-target-blank.ts",
@@ -540,7 +540,7 @@
     },
     {
       "rule_id": "js/unneeded-defensive-code",
-      "rule_index": 169,
+      "rule_index": 192,
       "level": "warning",
       "message": "This guard always evaluates to true.",
       "file": "packages/eslint-plugin-svelte/src/utils/get-node-module.ts",

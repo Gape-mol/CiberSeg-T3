@@ -8,7 +8,7 @@
   "issues": [
     {
       "rule_id": "js/insecure-temporary-file",
-      "rule_index": 98,
+      "rule_index": 99,
       "level": "warning",
       "message": "Insecure creation of file in [the os temp dir](1).",
       "file": "playground/vitestGlobalSetup.js",
@@ -22,7 +22,7 @@
     },
     {
       "rule_id": "js/insecure-temporary-file",
-      "rule_index": 98,
+      "rule_index": 99,
       "level": "warning",
       "message": "Insecure creation of file in [the os temp dir](1).",
       "file": "playground/vitestGlobalSetup.js",
@@ -35,49 +35,8 @@
       "properties": {}
     },
     {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable updateMessage.",
-      "file": "playground/$test/hmr-context.js",
-      "region": {
-        "startLine": 158,
-        "startColumn": 15,
-        "endColumn": 28
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import clickButton.",
-      "file": "playground/basic/reactive-statements.spec.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 57
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable app.",
-      "file": "playground/basic/src/main.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/superfluous-trailing-arguments",
-      "rule_index": 137,
+      "rule_index": 120,
       "level": "warning",
       "message": "Superfluous arguments passed to [function setError](1).",
       "file": "packages/svelte-hmr/runtime/proxy.js",
@@ -91,7 +50,7 @@
     },
     {
       "rule_id": "js/superfluous-trailing-arguments",
-      "rule_index": 137,
+      "rule_index": 120,
       "level": "warning",
       "message": "Superfluous arguments passed to [function setError](1).",
       "file": "packages/svelte-hmr/runtime/proxy.js",
@@ -99,6 +58,47 @@
         "startLine": 261,
         "startColumn": 21,
         "endColumn": 35
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable updateMessage.",
+      "file": "playground/$test/hmr-context.js",
+      "region": {
+        "startLine": 158,
+        "startColumn": 15,
+        "endColumn": 28
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import clickButton.",
+      "file": "playground/basic/reactive-statements.spec.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 57
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable app.",
+      "file": "playground/basic/src/main.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 10
       },
       "kind": "notApplicable",
       "properties": {}

@@ -294,6 +294,41 @@
       }
     },
     {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "54a0ac30b2c140e0",
+      "type": "contains"
+    },
+    {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "6cedfb83c90b7ee2",
+      "type": "contains"
+    },
+    {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "83832e45b61294a4",
+      "type": "contains"
+    },
+    {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "9c3b42f439d2fd6a",
+      "type": "contains"
+    },
+    {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "9eb4338500f07f9e",
+      "type": "contains"
+    },
+    {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "e6183e68ec0bf8ad",
+      "type": "contains"
+    },
+    {
+      "parent": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+      "child": "fa89ea83a493abb6",
+      "type": "contains"
+    },
+    {
       "parent": "6cedfb83c90b7ee2",
       "child": "7561d461b00ff11d",
       "type": "evident-by",
@@ -326,41 +361,6 @@
       }
     },
     {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "54a0ac30b2c140e0",
-      "type": "contains"
-    },
-    {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "6cedfb83c90b7ee2",
-      "type": "contains"
-    },
-    {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "83832e45b61294a4",
-      "type": "contains"
-    },
-    {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "9c3b42f439d2fd6a",
-      "type": "contains"
-    },
-    {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "9eb4338500f07f9e",
-      "type": "contains"
-    },
-    {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "e6183e68ec0bf8ad",
-      "type": "contains"
-    },
-    {
-      "parent": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-      "child": "fa89ea83a493abb6",
-      "type": "contains"
-    },
-    {
       "parent": "e6183e68ec0bf8ad",
       "child": "cc210d8a1a5f5704",
       "type": "evident-by",
@@ -384,7 +384,7 @@
         "path": "/.github/workflows/ci.yml"
       },
       "metadata": {
-        "mode": 644,
+        "mode": 664,
         "type": "RegularFile",
         "userID": 1000,
         "groupID": 1000,
@@ -408,7 +408,7 @@
         "path": "/.github/workflows/release.yml"
       },
       "metadata": {
-        "mode": 644,
+        "mode": 664,
         "type": "RegularFile",
         "userID": 1000,
         "groupID": 1000,
@@ -437,18 +437,18 @@
     }
   ],
   "source": {
-    "id": "a2e4e1ed275dfd6bb358a3f0fd45967356f4cbc42151ca1c6b7ad6acf8024519",
-    "name": "/workspaces/ciberseguridad_2026/data/repos/devalue",
+    "id": "5e120afc3922a490329dd06afbb6a033ccf44e9de09c8fccd12cb80f290d59ec",
+    "name": "/workspaces/CiberSeg-T3/data/repos/devalue",
     "version": "",
     "type": "directory",
     "metadata": {
-      "path": "/workspaces/ciberseguridad_2026/data/repos/devalue"
+      "path": "/workspaces/CiberSeg-T3/data/repos/devalue"
     }
   },
   "distro": {},
   "descriptor": {
     "name": "syft",
-    "version": "1.42.4",
+    "version": "1.43.0",
     "configuration": {
       "catalogers": {
         "requested": {
@@ -568,6 +568,7 @@
           "erlang-library",
           "swipl-binary",
           "dart-binary",
+          "deno-binary",
           "haskell-ghc-binary",
           "haskell-cabal-binary",
           "haskell-stack-binary",
@@ -576,6 +577,7 @@
           "nginx-binary",
           "bash-binary",
           "openssl-binary",
+          "openldap-search-binary",
           "qt-qtbase-lib",
           "gcc-binary",
           "fluent-bit-binary",

@@ -245,6 +245,36 @@
       }
     },
     {
+      "parent": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+      "child": "0655ed1d97886acf",
+      "type": "contains"
+    },
+    {
+      "parent": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+      "child": "54a0ac30b2c140e0",
+      "type": "contains"
+    },
+    {
+      "parent": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+      "child": "9eb4338500f07f9e",
+      "type": "contains"
+    },
+    {
+      "parent": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+      "child": "e6183e68ec0bf8ad",
+      "type": "contains"
+    },
+    {
+      "parent": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+      "child": "fa2e67b8c20f75f3",
+      "type": "contains"
+    },
+    {
+      "parent": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+      "child": "fe73ca5319ada165",
+      "type": "contains"
+    },
+    {
       "parent": "54a0ac30b2c140e0",
       "child": "cc210d8a1a5f5704",
       "type": "evident-by",
@@ -259,36 +289,6 @@
       "metadata": {
         "kind": "primary"
       }
-    },
-    {
-      "parent": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-      "child": "0655ed1d97886acf",
-      "type": "contains"
-    },
-    {
-      "parent": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-      "child": "54a0ac30b2c140e0",
-      "type": "contains"
-    },
-    {
-      "parent": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-      "child": "9eb4338500f07f9e",
-      "type": "contains"
-    },
-    {
-      "parent": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-      "child": "e6183e68ec0bf8ad",
-      "type": "contains"
-    },
-    {
-      "parent": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-      "child": "fa2e67b8c20f75f3",
-      "type": "contains"
-    },
-    {
-      "parent": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-      "child": "fe73ca5319ada165",
-      "type": "contains"
     },
     {
       "parent": "e6183e68ec0bf8ad",
@@ -322,7 +322,7 @@
         "path": "/.github/workflows/ci.yml"
       },
       "metadata": {
-        "mode": 644,
+        "mode": 664,
         "type": "RegularFile",
         "userID": 1000,
         "groupID": 1000,
@@ -346,7 +346,7 @@
         "path": "/.github/workflows/release.yml"
       },
       "metadata": {
-        "mode": 644,
+        "mode": 664,
         "type": "RegularFile",
         "userID": 1000,
         "groupID": 1000,
@@ -375,18 +375,18 @@
     }
   ],
   "source": {
-    "id": "d189111dd6e5c8f61d4b5d729b9b350ae2e8770e922b3f7c94475093b9aa7026",
-    "name": "/workspaces/ciberseguridad_2026/data/repos/svelte-hmr",
+    "id": "2ef09600953ea1326f96f808a78dc2300bdef2fb91f64e909501093c2cc8b5d1",
+    "name": "/workspaces/CiberSeg-T3/data/repos/svelte-hmr",
     "version": "",
     "type": "directory",
     "metadata": {
-      "path": "/workspaces/ciberseguridad_2026/data/repos/svelte-hmr"
+      "path": "/workspaces/CiberSeg-T3/data/repos/svelte-hmr"
     }
   },
   "distro": {},
   "descriptor": {
     "name": "syft",
-    "version": "1.42.4",
+    "version": "1.43.0",
     "configuration": {
       "catalogers": {
         "requested": {
@@ -506,6 +506,7 @@
           "erlang-library",
           "swipl-binary",
           "dart-binary",
+          "deno-binary",
           "haskell-ghc-binary",
           "haskell-cabal-binary",
           "haskell-stack-binary",
@@ -514,6 +515,7 @@
           "nginx-binary",
           "bash-binary",
           "openssl-binary",
+          "openldap-search-binary",
           "qt-qtbase-lib",
           "gcc-binary",
           "fluent-bit-binary",

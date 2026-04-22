@@ -65,10 +65,10 @@
     {
       "package_name": "vite",
       "current_version": "5.4.0",
-      "vuln_id": "GHSA-859w-5945-r5v3",
+      "vuln_id": "GHSA-4w7w-66w2-5vf9",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "Vite's server.fs.deny bypassed with /. for files under project root",
+      "message": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -76,10 +76,10 @@
     {
       "package_name": "vite",
       "current_version": "5.4.0",
-      "vuln_id": "GHSA-4w7w-66w2-5vf9",
+      "vuln_id": "GHSA-859w-5945-r5v3",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+      "message": "Vite's server.fs.deny bypassed with /. for files under project root",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -140,28 +140,6 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "picomatch",
-      "current_version": "2.3.1",
-      "vuln_id": "GHSA-3v7f-55p6-f55p",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "picomatch",
-      "current_version": "4.0.2",
-      "vuln_id": "GHSA-3v7f-55p6-f55p",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "vite",
       "current_version": "5.4.0",
       "vuln_id": "GHSA-vg6x-rcgg-rjx6",
@@ -184,6 +162,61 @@
       "type": "vulnerability"
     },
     {
+      "package_name": "@babel/runtime",
+      "current_version": "7.26.0",
+      "vuln_id": "GHSA-968p-4wvh-cqc8",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "flatted",
+      "current_version": "3.3.1",
+      "vuln_id": "GHSA-rf6f-7fwh-wjgh",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Prototype Pollution via parse() in NodeJS flatted",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "4.0.2",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "tmp",
+      "current_version": "0.0.33",
+      "vuln_id": "GHSA-52f5-9888-hmc6",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
       "package_name": "picomatch",
       "current_version": "2.3.1",
       "vuln_id": "GHSA-c2c7-rcm5-vvqj",
@@ -201,39 +234,6 @@
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "flatted",
-      "current_version": "3.3.1",
-      "vuln_id": "GHSA-rf6f-7fwh-wjgh",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Prototype Pollution via parse() in NodeJS flatted",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "@babel/runtime",
-      "current_version": "7.26.0",
-      "vuln_id": "GHSA-968p-4wvh-cqc8",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Babel has inefficient RegExp complexity in generated code with .replace when transpiling named capturing groups",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "tmp",
-      "current_version": "0.0.33",
-      "vuln_id": "GHSA-52f5-9888-hmc6",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "tmp allows arbitrary temporary file / directory write via symbolic link `dir` parameter",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -297,6 +297,6 @@
   "grype_metadata": {
     "grype_version": "unknown",
     "db_location": "",
-    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/esrap"
+    "scanned_path": "/workspaces/CiberSeg-T3/data/repos/esrap"
   }
 }

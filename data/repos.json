@@ -61,11 +61,6 @@
             "ref": "main"
         },
         {
-            "url": "https://github.com/sveltejs/svelte-ecosystem-ci.git",
-            "path": "data/repos/svelte-ecosystem-ci",
-            "ref": "main"
-        },
-        {
             "url": "https://github.com/sveltejs/dts-buddy.git",
             "path": "data/repos/dts-buddy",
             "ref": "main"

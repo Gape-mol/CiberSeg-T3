@@ -8,7 +8,7 @@
   "issues": [
     {
       "rule_id": "js/indirect-command-line-injection",
-      "rule_index": 86,
+      "rule_index": 90,
       "level": "warning",
       "message": "This command depends on an unsanitized [command-line argument](1).",
       "file": "benchmarking/compare/index.js",
@@ -22,7 +22,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -36,7 +36,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -50,7 +50,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -64,7 +64,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -78,7 +78,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -92,7 +92,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -106,7 +106,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -120,7 +120,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -134,7 +134,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -148,7 +148,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -162,7 +162,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -176,7 +176,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -190,7 +190,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -204,7 +204,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -218,7 +218,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -232,7 +232,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -246,7 +246,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).",
       "file": "src/uneval.js",
@@ -260,7 +260,7 @@
     },
     {
       "rule_id": "js/unsafe-code-construction",
-      "rule_index": 90,
+      "rule_index": 95,
       "level": "warning",
       "message": "This string concatenation which depends on [library input](1) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](1) is later [interpreted as code](4).\nThis string concatenation which depends on [library input](5) is later [interpreted as code](2).\nThis string concatenation which depends on [library input](5) is later [interpreted as code](3).\nThis string concatenation which depends on [library input](5) is later [interpreted as code](4).",
       "file": "src/utils.js",
@@ -273,22 +273,8 @@
       "properties": {}
     },
     {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable js.",
-      "file": "test/index.test.js",
-      "region": {
-        "startLine": 1277,
-        "startColumn": 8,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/automatic-semicolon-insertion",
-      "rule_index": 134,
+      "rule_index": 125,
       "level": "warning",
       "message": "Avoid automated semicolon insertion (97% of all statements in [the enclosing function](1) have an explicit semicolon).",
       "file": "src/uneval.js",
@@ -301,7 +287,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character '<' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -315,7 +301,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character '/' is [repeated in the same character class](1).\nCharacter '/' is [repeated in the same character class](2).",
       "file": "test/index.test.js",
@@ -329,7 +315,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 's' is [repeated in the same character class](1).\nCharacter 's' is [repeated in the same character class](2).\nCharacter 's' is [repeated in the same character class](3).",
       "file": "test/index.test.js",
@@ -343,7 +329,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'c' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -357,7 +343,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'r' is [repeated in the same character class](1).\nCharacter 'r' is [repeated in the same character class](2).",
       "file": "test/index.test.js",
@@ -371,7 +357,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'i' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -385,7 +371,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'p' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -399,7 +385,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 't' is [repeated in the same character class](1).\nCharacter 't' is [repeated in the same character class](2).",
       "file": "test/index.test.js",
@@ -413,7 +399,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character '>' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -427,7 +413,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character ''' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -441,7 +427,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character '<' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -455,7 +441,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character '/' is [repeated in the same character class](1).\nCharacter '/' is [repeated in the same character class](2).",
       "file": "test/index.test.js",
@@ -469,7 +455,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 's' is [repeated in the same character class](1).\nCharacter 's' is [repeated in the same character class](2).\nCharacter 's' is [repeated in the same character class](3).",
       "file": "test/index.test.js",
@@ -483,7 +469,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'c' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -497,7 +483,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'r' is [repeated in the same character class](1).\nCharacter 'r' is [repeated in the same character class](2).",
       "file": "test/index.test.js",
@@ -511,7 +497,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'i' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -525,7 +511,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 'p' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -539,7 +525,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character 't' is [repeated in the same character class](1).\nCharacter 't' is [repeated in the same character class](2).",
       "file": "test/index.test.js",
@@ -553,7 +539,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character '>' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -567,7 +553,7 @@
     },
     {
       "rule_id": "js/regex/duplicate-in-character-class",
-      "rule_index": 181,
+      "rule_index": 138,
       "level": "warning",
       "message": "Character ''' is [repeated in the same character class](1).",
       "file": "test/index.test.js",
@@ -575,6 +561,20 @@
         "startLine": 726,
         "startColumn": 44,
         "endColumn": 45
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable js.",
+      "file": "test/index.test.js",
+      "region": {
+        "startLine": 1277,
+        "startColumn": 8,
+        "endColumn": 10
       },
       "kind": "notApplicable",
       "properties": {}

@@ -41,6 +41,17 @@
       "type": "vulnerability"
     },
     {
+      "package_name": "cookie",
+      "current_version": "0.6.0",
+      "vuln_id": "GHSA-pxg6-pf52-xh8x",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "cookie accepts cookie name, path, and domain with out of bounds characters",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
       "package_name": "picomatch",
       "current_version": "2.3.1",
       "vuln_id": "GHSA-3v7f-55p6-f55p",
@@ -63,12 +74,12 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "cookie",
-      "current_version": "0.6.0",
-      "vuln_id": "GHSA-pxg6-pf52-xh8x",
+      "package_name": "file-type",
+      "current_version": "16.5.4",
+      "vuln_id": "GHSA-5v7r-6r5c-r473",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "cookie accepts cookie name, path, and domain with out of bounds characters",
+      "message": "file-type affected by infinite loop in ASF parser on malformed input with zero-size sub-header",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -107,17 +118,6 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "file-type",
-      "current_version": "16.5.4",
-      "vuln_id": "GHSA-5v7r-6r5c-r473",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "file-type affected by infinite loop in ASF parser on malformed input with zero-size sub-header",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "tar",
       "current_version": "7.5.9",
       "vuln_id": "GHSA-9ppj-qmqm-q256",
@@ -143,6 +143,6 @@
   "grype_metadata": {
     "grype_version": "unknown",
     "db_location": "",
-    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/svelte.dev"
+    "scanned_path": "/workspaces/CiberSeg-T3/data/repos/svelte.dev"
   }
 }

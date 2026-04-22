@@ -8,7 +8,7 @@
   "issues": [
     {
       "rule_id": "js/incomplete-sanitization",
-      "rule_index": 9,
+      "rule_index": 51,
       "level": "warning",
       "message": "This does not escape backslash characters in the input.",
       "file": "src/parser/typescript/analyze/index.ts",
@@ -22,7 +22,7 @@
     },
     {
       "rule_id": "js/polynomial-redos",
-      "rule_index": 80,
+      "rule_index": 83,
       "level": "warning",
       "message": "This [regular expression](1) that depends on [library input](2) may run slow on strings starting with '<!--' and with many repetitions of '<!--'.",
       "file": "src/context/index.ts",
@@ -36,7 +36,7 @@
     },
     {
       "rule_id": "js/file-system-race",
-      "rule_index": 92,
+      "rule_index": 87,
       "level": "warning",
       "message": "The file may have changed since it [was checked](1).",
       "file": "tests/src/integrations.ts",
@@ -50,7 +50,7 @@
     },
     {
       "rule_id": "js/file-system-race",
-      "rule_index": 92,
+      "rule_index": 87,
       "level": "warning",
       "message": "The file may have changed since it [was checked](1).",
       "file": "tools/update-meta.ts",
@@ -64,7 +64,7 @@
     },
     {
       "rule_id": "js/file-system-race",
-      "rule_index": 92,
+      "rule_index": 87,
       "level": "warning",
       "message": "The file may have changed since it [was checked](1).",
       "file": "tools/update-meta.ts",
@@ -77,22 +77,8 @@
       "properties": {}
     },
     {
-      "rule_id": "js/unknown-directive",
-      "rule_index": 168,
-      "level": "warning",
-      "message": "Unknown directive: 'assert shim'.",
-      "file": "explorer-v2/build-system/shim/assert.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 2,
-        "endColumn": 16
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/property-access-on-non-object",
-      "rule_index": 171,
+      "rule_index": 181,
       "level": "warning",
       "message": "The base expression of this property access is always null.",
       "file": "tests/fixtures/integrations/type-info-tests/$derived2-ts-input.svelte.ts",
@@ -100,6 +86,20 @@
         "startLine": 5,
         "startColumn": 32,
         "endColumn": 35
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unknown-directive",
+      "rule_index": 184,
+      "level": "warning",
+      "message": "Unknown directive: 'assert shim'.",
+      "file": "explorer-v2/build-system/shim/assert.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 2,
+        "endColumn": 16
       },
       "kind": "notApplicable",
       "properties": {}

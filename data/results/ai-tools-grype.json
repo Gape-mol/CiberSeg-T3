@@ -52,28 +52,6 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "picomatch",
-      "current_version": "2.3.1",
-      "vuln_id": "GHSA-3v7f-55p6-f55p",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "picomatch",
-      "current_version": "4.0.3",
-      "vuln_id": "GHSA-3v7f-55p6-f55p",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "devalue",
       "current_version": "5.6.2",
       "vuln_id": "GHSA-cfw5-2vxh-hr84",
@@ -107,23 +85,12 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "picomatch",
-      "current_version": "2.3.1",
-      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "package_name": "flatted",
+      "current_version": "3.3.3",
+      "vuln_id": "GHSA-rf6f-7fwh-wjgh",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "picomatch",
-      "current_version": "4.0.3",
-      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "message": "Prototype Pollution via parse() in NodeJS flatted",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -135,17 +102,6 @@
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "path-to-regexp vulnerable to Denial of Service via sequential optional groups",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "flatted",
-      "current_version": "3.3.3",
-      "vuln_id": "GHSA-rf6f-7fwh-wjgh",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Prototype Pollution via parse() in NodeJS flatted",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -164,65 +120,10 @@
     {
       "package_name": "hono",
       "current_version": "4.11.7",
-      "vuln_id": "GHSA-wmmm-f939-6g9c",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Hono: Middleware bypass via repeated slashes in serveStatic",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "brace-expansion",
-      "current_version": "1.1.12",
-      "vuln_id": "GHSA-f886-m6hf-6m8v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "brace-expansion",
-      "current_version": "2.0.2",
-      "vuln_id": "GHSA-f886-m6hf-6m8v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "hono",
-      "current_version": "4.11.7",
       "vuln_id": "GHSA-p6xx-57qc-3wxr",
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "Hono Vulnerable to SSE Control Field Injection via CR/LF in writeSSE()",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "defu",
-      "current_version": "6.1.4",
-      "vuln_id": "GHSA-737v-mqg7-c878",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "defu: Prototype pollution via `__proto__` key in defaults argument",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "hono",
-      "current_version": "4.11.7",
-      "vuln_id": "GHSA-xpcf-pg52-r92g",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Hono has incorrect IP matching in ipRestriction() for IPv4-mapped IPv6 addresses",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -250,12 +151,23 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "@hono/node-server",
-      "current_version": "1.19.9",
-      "vuln_id": "GHSA-92pp-h63x-v22m",
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "@hono/node-server: Middleware bypass via repeated slashes in serveStatic",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "4.0.3",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -283,28 +195,6 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "hono",
-      "current_version": "4.11.7",
-      "vuln_id": "GHSA-r5rp-j6wh-rvv4",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Hono: Non-breaking space prefix bypass in cookie name handling in getCookie()",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "hono",
-      "current_version": "4.11.7",
-      "vuln_id": "GHSA-xf4j-xp2r-rqqx",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Hono: Path traversal in toSSG() allows writing files outside the output directory",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "minimatch",
       "current_version": "10.1.1",
       "vuln_id": "GHSA-7r86-cg39-jmmj",
@@ -366,17 +256,6 @@
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "qs",
-      "current_version": "6.14.1",
-      "vuln_id": "GHSA-w7fw-mjwx-w883",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "qs's arrayLimit bypass in comma parsing allows denial of service",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -426,6 +305,17 @@
       "type": "vulnerability"
     },
     {
+      "package_name": "qs",
+      "current_version": "6.14.1",
+      "vuln_id": "GHSA-w7fw-mjwx-w883",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "qs's arrayLimit bypass in comma parsing allows denial of service",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
       "package_name": "@isaacs/brace-expansion",
       "current_version": "5.0.0",
       "vuln_id": "GHSA-7h2j-956f-4vf2",
@@ -443,6 +333,28 @@
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "Svelte vulnerable to XSS during SSR with contenteditable `bind:innerText` and `bind:textContent`",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "4.0.3",
+      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -470,12 +382,34 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "flatted",
-      "current_version": "3.3.3",
-      "vuln_id": "GHSA-25h7-pfq9-p65f",
+      "package_name": "brace-expansion",
+      "current_version": "1.1.12",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "2.0.2",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "hono",
+      "current_version": "4.11.7",
+      "vuln_id": "GHSA-wmmm-f939-6g9c",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Hono: Middleware bypass via repeated slashes in serveStatic",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -487,6 +421,50 @@
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "@modelcontextprotocol/sdk has cross-client data leak via shared server/transport instance reuse",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "flatted",
+      "current_version": "3.3.3",
+      "vuln_id": "GHSA-25h7-pfq9-p65f",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "defu",
+      "current_version": "6.1.4",
+      "vuln_id": "GHSA-737v-mqg7-c878",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "defu: Prototype pollution via `__proto__` key in defaults argument",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "hono",
+      "current_version": "4.11.7",
+      "vuln_id": "GHSA-xpcf-pg52-r92g",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Hono has incorrect IP matching in ipRestriction() for IPv4-mapped IPv6 addresses",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "@hono/node-server",
+      "current_version": "1.19.9",
+      "vuln_id": "GHSA-92pp-h63x-v22m",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "@hono/node-server: Middleware bypass via repeated slashes in serveStatic",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -514,12 +492,34 @@
       "type": "vulnerability"
     },
     {
+      "package_name": "hono",
+      "current_version": "4.11.7",
+      "vuln_id": "GHSA-r5rp-j6wh-rvv4",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Hono: Non-breaking space prefix bypass in cookie name handling in getCookie()",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
       "package_name": "tar",
       "current_version": "7.5.7",
       "vuln_id": "GHSA-9ppj-qmqm-q256",
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "hono",
+      "current_version": "4.11.7",
+      "vuln_id": "GHSA-xf4j-xp2r-rqqx",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Hono: Path traversal in toSSG() allows writing files outside the output directory",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -704,6 +704,6 @@
   "grype_metadata": {
     "grype_version": "unknown",
     "db_location": "",
-    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/ai-tools"
+    "scanned_path": "/workspaces/CiberSeg-T3/data/repos/ai-tools"
   }
 }

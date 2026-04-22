@@ -8,7 +8,7 @@
   "issues": [
     {
       "rule_id": "js/redos",
-      "rule_index": 81,
+      "rule_index": 82,
       "level": "warning",
       "message": "This part of the regular expression may cause exponential backtracking on strings starting with '<script !=' and containing many repetitions of '\"\" !='.",
       "file": "packages/vite-plugin-svelte/src/utils/compile.js",
@@ -22,7 +22,7 @@
     },
     {
       "rule_id": "js/redos",
-      "rule_index": 81,
+      "rule_index": 82,
       "level": "warning",
       "message": "This part of the regular expression may cause exponential backtracking on strings starting with '<script !=!' and containing many repetitions of '  !=!'.",
       "file": "packages/vite-plugin-svelte/src/utils/compile.js",
@@ -36,7 +36,7 @@
     },
     {
       "rule_id": "js/redos",
-      "rule_index": 81,
+      "rule_index": 82,
       "level": "warning",
       "message": "This part of the regular expression may cause exponential backtracking on strings starting with '<style' and containing many repetitions of '  !=!'.",
       "file": "packages/vite-plugin-svelte/src/utils/error.js",
@@ -50,7 +50,7 @@
     },
     {
       "rule_id": "js/redos",
-      "rule_index": 81,
+      "rule_index": 82,
       "level": "warning",
       "message": "This part of the regular expression may cause exponential backtracking on strings starting with '<style !=' and containing many repetitions of '\"\" !='.",
       "file": "packages/vite-plugin-svelte/src/utils/error.js",
@@ -64,7 +64,7 @@
     },
     {
       "rule_id": "js/redos",
-      "rule_index": 81,
+      "rule_index": 82,
       "level": "warning",
       "message": "This part of the regular expression may cause exponential backtracking on strings starting with '<style' and containing many repetitions of '  '.",
       "file": "packages/vite-plugin-svelte/src/utils/error.js",
@@ -78,7 +78,7 @@
     },
     {
       "rule_id": "js/redos",
-      "rule_index": 81,
+      "rule_index": 82,
       "level": "warning",
       "message": "This part of the regular expression may cause exponential backtracking on strings starting with '<style ' and containing many repetitions of '! '.",
       "file": "packages/vite-plugin-svelte/src/utils/error.js",
@@ -92,7 +92,7 @@
     },
     {
       "rule_id": "js/insecure-temporary-file",
-      "rule_index": 98,
+      "rule_index": 99,
       "level": "warning",
       "message": "Insecure creation of file in [the os temp dir](1).",
       "file": "packages/e2e-tests/vitestGlobalSetup.ts",
@@ -105,47 +105,8 @@
       "properties": {}
     },
     {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import build.",
-      "file": "packages/e2e-tests/css-dev-sourcemap/vite.config.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 44
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import env.",
-      "file": "packages/e2e-tests/css-treeshake/vite.config.js",
-      "region": {
-        "startLine": 3,
-        "endColumn": 36
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import vite.",
-      "file": "packages/e2e-tests/preprocess-with-vite/vite.config.js",
-      "region": {
-        "startLine": 4,
-        "endColumn": 30
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/superfluous-trailing-arguments",
-      "rule_index": 137,
+      "rule_index": 120,
       "level": "warning",
       "message": "Superfluous argument passed to [function createCompileSvelte](1).",
       "file": "packages/vite-plugin-svelte/__tests__/compile.spec.js",
@@ -159,7 +120,7 @@
     },
     {
       "rule_id": "js/superfluous-trailing-arguments",
-      "rule_index": 137,
+      "rule_index": 120,
       "level": "warning",
       "message": "Superfluous argument passed to [function createCompileSvelte](1).",
       "file": "packages/vite-plugin-svelte/__tests__/compile.spec.js",
@@ -173,7 +134,7 @@
     },
     {
       "rule_id": "js/superfluous-trailing-arguments",
-      "rule_index": 137,
+      "rule_index": 120,
       "level": "warning",
       "message": "Superfluous argument passed to [function createCompileSvelte](1).",
       "file": "packages/vite-plugin-svelte/__tests__/compile.spec.js",
@@ -187,7 +148,7 @@
     },
     {
       "rule_id": "js/superfluous-trailing-arguments",
-      "rule_index": 137,
+      "rule_index": 120,
       "level": "warning",
       "message": "Superfluous argument passed to [function preprocessSvelte](1).",
       "file": "packages/vite-plugin-svelte/src/plugins/preprocess.js",
@@ -201,7 +162,7 @@
     },
     {
       "rule_id": "js/syntax-error",
-      "rule_index": 142,
+      "rule_index": 134,
       "level": "warning",
       "message": "Error: Unexpected token",
       "file": "packages/e2e-tests/build-watch/src/stores/hmr-stores.js",
@@ -215,7 +176,7 @@
     },
     {
       "rule_id": "js/syntax-error",
-      "rule_index": 142,
+      "rule_index": 134,
       "level": "warning",
       "message": "Error: Unexpected token",
       "file": "packages/e2e-tests/hmr/src/stores/hmr-stores.js",
@@ -229,7 +190,7 @@
     },
     {
       "rule_id": "js/regex/unmatchable-dollar",
-      "rule_index": 183,
+      "rule_index": 143,
       "level": "warning",
       "message": "This assertion can never match.",
       "file": "packages/vite-plugin-svelte/src/plugins/preprocess.js",
@@ -237,6 +198,45 @@
         "startLine": 55,
         "startColumn": 38,
         "endColumn": 39
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import build.",
+      "file": "packages/e2e-tests/css-dev-sourcemap/vite.config.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 44
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import env.",
+      "file": "packages/e2e-tests/css-treeshake/vite.config.js",
+      "region": {
+        "startLine": 3,
+        "endColumn": 36
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import vite.",
+      "file": "packages/e2e-tests/preprocess-with-vite/vite.config.js",
+      "region": {
+        "startLine": 4,
+        "endColumn": 30
       },
       "kind": "notApplicable",
       "properties": {}

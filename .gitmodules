@@ -1,36 +1,68 @@
 [submodule "data/repos/svelte"]
 	path = data/repos/svelte
+	url = https://github.com/sveltejs/svelte.git
+	branch = main
 [submodule "data/repos/svelte-loader"]
 	path = data/repos/svelte-loader
+	url = https://github.com/sveltejs/svelte-loader.git
+	branch = master
 [submodule "data/repos/realworld"]
 	path = data/repos/realworld
+	url = https://github.com/sveltejs/realworld.git
+	branch = master
 [submodule "data/repos/devalue"]
 	path = data/repos/devalue
+	url = https://github.com/sveltejs/devalue.git
+	branch = main
 [submodule "data/repos/svelte-hmr"]
 	path = data/repos/svelte-hmr
+	url = https://github.com/sveltejs/svelte-hmr.git
+	branch = master
 [submodule "data/repos/language-tools"]
 	path = data/repos/language-tools
+	url = https://github.com/sveltejs/language-tools.git
+	branch = master
 [submodule "data/repos/eslint-config"]
 	path = data/repos/eslint-config
+	url = https://github.com/sveltejs/eslint-config.git
+	branch = main
 [submodule "data/repos/kit"]
 	path = data/repos/kit
+	url = https://github.com/sveltejs/kit.git
+	branch = main
 [submodule "data/repos/sites"]
 	path = data/repos/sites
+	url = https://github.com/sveltejs/sites.git
+	branch = master
 [submodule "data/repos/vite-plugin-svelte"]
 	path = data/repos/vite-plugin-svelte
+	url = https://github.com/sveltejs/vite-plugin-svelte.git
+	branch = main
 [submodule "data/repos/svelte-eslint-parser"]
 	path = data/repos/svelte-eslint-parser
+	url = https://github.com/sveltejs/svelte-eslint-parser.git
+	branch = main
 [submodule "data/repos/eslint-plugin-svelte"]
 	path = data/repos/eslint-plugin-svelte
-[submodule "data/repos/svelte-ecosystem-ci"]
-	path = data/repos/svelte-ecosystem-ci
+	url = https://github.com/sveltejs/eslint-plugin-svelte.git
+	branch = main
 [submodule "data/repos/dts-buddy"]
 	path = data/repos/dts-buddy
+	url = https://github.com/sveltejs/dts-buddy.git
+	branch = main
 [submodule "data/repos/esrap"]
 	path = data/repos/esrap
+	url = https://github.com/sveltejs/esrap.git
+	branch = main
 [submodule "data/repos/svelte.dev"]
 	path = data/repos/svelte.dev
+	url = https://github.com/sveltejs/svelte.dev.git
+	branch = main
 [submodule "data/repos/cli"]
 	path = data/repos/cli
+	url = https://github.com/sveltejs/cli.git
+	branch = main
 [submodule "data/repos/ai-tools"]
 	path = data/repos/ai-tools
+	url = https://github.com/sveltejs/ai-tools.git
+	branch = main

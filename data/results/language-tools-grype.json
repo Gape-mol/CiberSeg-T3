@@ -8,23 +8,23 @@
   },
   "vulnerabilities": [
     {
-      "package_name": "vite",
-      "current_version": "7.0.4",
-      "vuln_id": "GHSA-p9ff-h696-f583",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "rollup",
       "current_version": "3.7.5",
       "vuln_id": "GHSA-gcx4-mw62-g8wm",
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "DOM Clobbering Gadget found in rollup bundled scripts that leads to XSS",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "vite",
+      "current_version": "7.0.4",
+      "vuln_id": "GHSA-p9ff-h696-f583",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -118,39 +118,6 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "picomatch",
-      "current_version": "2.3.1",
-      "vuln_id": "GHSA-3v7f-55p6-f55p",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "picomatch",
-      "current_version": "4.0.3",
-      "vuln_id": "GHSA-3v7f-55p6-f55p",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "lodash",
-      "current_version": "4.17.21",
-      "vuln_id": "GHSA-r5fr-rjxr-66jc",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "lodash vulnerable to Code Injection via `_.template` imports key names",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
       "package_name": "micromatch",
       "current_version": "4.0.5",
       "vuln_id": "GHSA-952p-6rrq-rcjv",
@@ -195,12 +162,23 @@
       "type": "vulnerability"
     },
     {
-      "package_name": "picomatch",
-      "current_version": "2.3.1",
-      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "package_name": "lodash",
+      "current_version": "4.17.21",
+      "vuln_id": "GHSA-r5fr-rjxr-66jc",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "message": "lodash vulnerable to Code Injection via `_.template` imports key names",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -208,65 +186,10 @@
     {
       "package_name": "picomatch",
       "current_version": "4.0.3",
-      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_id": "GHSA-3v7f-55p6-f55p",
       "vuln_severity": "low",
       "fix_version": "N/A",
-      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "lodash",
-      "current_version": "4.17.21",
-      "vuln_id": "GHSA-f23m-r3pf-42rh",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "brace-expansion",
-      "current_version": "1.1.11",
-      "vuln_id": "GHSA-f886-m6hf-6m8v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "brace-expansion",
-      "current_version": "2.0.1",
-      "vuln_id": "GHSA-f886-m6hf-6m8v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "brace-expansion",
-      "current_version": "5.0.4",
-      "vuln_id": "GHSA-f886-m6hf-6m8v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-      "cwe": "N/A",
-      "cvss_score": 0,
-      "type": "vulnerability"
-    },
-    {
-      "package_name": "serialize-javascript",
-      "current_version": "6.0.0",
-      "vuln_id": "GHSA-qj8w-gfj5-8c6v",
-      "vuln_severity": "low",
-      "fix_version": "N/A",
-      "message": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
+      "message": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -415,12 +338,78 @@
       "type": "vulnerability"
     },
     {
+      "package_name": "picomatch",
+      "current_version": "2.3.1",
+      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "picomatch",
+      "current_version": "4.0.3",
+      "vuln_id": "GHSA-c2c7-rcm5-vvqj",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
       "package_name": "svelte",
       "current_version": "4.2.19",
       "vuln_id": "GHSA-crpf-4hrx-3jrp",
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "Svelte SSR attribute spreading includes inherited properties from prototype chain",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "lodash",
+      "current_version": "4.17.21",
+      "vuln_id": "GHSA-f23m-r3pf-42rh",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "lodash vulnerable to Prototype Pollution via array path bypass in `_.unset` and `_.omit`",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "1.1.11",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "2.0.1",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "brace-expansion",
+      "current_version": "5.0.4",
+      "vuln_id": "GHSA-f886-m6hf-6m8v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -443,6 +432,17 @@
       "vuln_severity": "low",
       "fix_version": "N/A",
       "message": "js-yaml has prototype pollution in merge (<<)",
+      "cwe": "N/A",
+      "cvss_score": 0,
+      "type": "vulnerability"
+    },
+    {
+      "package_name": "serialize-javascript",
+      "current_version": "6.0.0",
+      "vuln_id": "GHSA-qj8w-gfj5-8c6v",
+      "vuln_severity": "low",
+      "fix_version": "N/A",
+      "message": "Serialize JavaScript has CPU Exhaustion Denial of Service via crafted array-like objects",
       "cwe": "N/A",
       "cvss_score": 0,
       "type": "vulnerability"
@@ -528,6 +528,6 @@
   "grype_metadata": {
     "grype_version": "unknown",
     "db_location": "",
-    "scanned_path": "/workspaces/ciberseguridad_2026/data/repos/language-tools"
+    "scanned_path": "/workspaces/CiberSeg-T3/data/repos/language-tools"
   }
 }

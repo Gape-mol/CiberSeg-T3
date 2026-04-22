@@ -7,1527 +7,8 @@
   },
   "issues": [
     {
-      "rule_id": "js/useless-assignment-to-local",
-      "rule_index": 103,
-      "level": "warning",
-      "message": "The value assigned to a here is unused.",
-      "file": "test/samples/var-declaration/expected.js",
-      "region": {
-        "startLine": 58,
-        "startColumn": 2,
-        "endColumn": 7
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/useless-assignment-to-local",
-      "rule_index": 103,
-      "level": "warning",
-      "message": "The value assigned to b here is unused.",
-      "file": "test/samples/var-declaration/expected.js",
-      "region": {
-        "startLine": 59,
-        "startColumn": 2,
-        "endColumn": 7
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/useless-assignment-to-local",
-      "rule_index": 103,
-      "level": "warning",
-      "message": "The value assigned to a here is unused.",
-      "file": "test/samples/var-declaration/input.js",
-      "region": {
-        "startLine": 58,
-        "startColumn": 2,
-        "endColumn": 7
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/useless-assignment-to-local",
-      "rule_index": 103,
-      "level": "warning",
-      "message": "The value assigned to b here is unused.",
-      "file": "test/samples/var-declaration/input.js",
-      "region": {
-        "startLine": 59,
-        "startColumn": 2,
-        "endColumn": 7
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/use-before-declaration",
-      "rule_index": 105,
-      "level": "warning",
-      "message": "Variable 'a' is used before its [declaration](1).",
-      "file": "test/samples/var-declaration/expected.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 2,
-        "endColumn": 3
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/use-before-declaration",
-      "rule_index": 105,
-      "level": "warning",
-      "message": "Variable 'b' is used before its [declaration](1).",
-      "file": "test/samples/var-declaration/expected.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 2,
-        "endColumn": 3
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/use-before-declaration",
-      "rule_index": 105,
-      "level": "warning",
-      "message": "Variable 'a' is used before its [declaration](1).",
-      "file": "test/samples/var-declaration/input.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 2,
-        "endColumn": 3
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/use-before-declaration",
-      "rule_index": 105,
-      "level": "warning",
-      "message": "Variable 'b' is used before its [declaration](1).",
-      "file": "test/samples/var-declaration/input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 2,
-        "endColumn": 3
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import Context.",
-      "file": "src/languages/ts/index.js",
-      "region": {
-        "startLine": 4,
-        "endColumn": 33
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable parserName.",
-      "file": "test/esrap.test.js",
-      "region": {
-        "startLine": 102,
-        "startColumn": 14,
-        "endColumn": 24
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable skip.",
-      "file": "test/esrap.test.js",
-      "region": {
-        "startLine": 102,
-        "startColumn": 28,
-        "endColumn": 32
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable parse.",
-      "file": "test/esrap.test.js",
-      "region": {
-        "startLine": 102,
-        "startColumn": 34,
-        "endColumn": 39
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable skipMap.",
-      "file": "test/esrap.test.js",
-      "region": {
-        "startLine": 102,
-        "startColumn": 53,
-        "endColumn": 60
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable a.",
-      "file": "test/samples/arrow-function-needs-braces/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable b.",
-      "file": "test/samples/arrow-function-needs-braces/expected.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable c.",
-      "file": "test/samples/arrow-function-needs-braces/expected.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable a.",
-      "file": "test/samples/arrow-function-needs-braces/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable b.",
-      "file": "test/samples/arrow-function-needs-braces/input.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable c.",
-      "file": "test/samples/arrow-function-needs-braces/input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused class Foo.",
-      "file": "test/samples/class-property/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused class Foo.",
-      "file": "test/samples/class-property/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused class Foo.",
-      "file": "test/samples/class-static-block/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused class Foo.",
-      "file": "test/samples/class-static-block/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj.",
-      "file": "test/samples/comment-block/expected.js",
-      "region": {
-        "startLine": 7,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj.",
-      "file": "test/samples/comment-block/input.js",
-      "region": {
-        "startLine": 7,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj.",
-      "file": "test/samples/comment-inline/expected.js",
-      "region": {
-        "startLine": 7,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function bar.",
-      "file": "test/samples/comment-inline/expected.js",
-      "region": {
-        "startLine": 12,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj.",
-      "file": "test/samples/comment-inline/input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function bar.",
-      "file": "test/samples/comment-inline/input.js",
-      "region": {
-        "startLine": 11,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import foo.",
-      "file": "test/samples/comment-inline-inserted/expected.js",
-      "region": {
-        "startLine": 5,
-        "endColumn": 32
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import foo.",
-      "file": "test/samples/comment-inline-inserted/input.js",
-      "region": {
-        "startLine": 5,
-        "endColumn": 32
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/comment-mixed-trailing/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/comment-mixed-trailing/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/comment-within-parentheses/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function bar.",
-      "file": "test/samples/comment-within-parentheses/expected.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/comment-within-parentheses/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function bar.",
-      "file": "test/samples/comment-within-parentheses/input.js",
-      "region": {
-        "startLine": 6,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/deconflict-let/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/deconflict-let/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable answer.",
-      "file": "test/samples/destructured-declaration/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 9,
-        "endColumn": 15
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable answer.",
-      "file": "test/samples/destructured-declaration/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 9,
-        "endColumn": 15
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function x.",
-      "file": "test/samples/empty-block/expected.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 10,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function x.",
-      "file": "test/samples/empty-block/input.js",
-      "region": {
-        "startLine": 5,
-        "startColumn": 10,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/function-declaration/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/function-declaration/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable object.",
-      "file": "test/samples/function-expression/expected.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 5,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable object.",
-      "file": "test/samples/function-expression/input.js",
-      "region": {
-        "startLine": 4,
-        "startColumn": 5,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import foo.",
-      "file": "test/samples/import/expected.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 25
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import/expected.js",
-      "region": {
-        "startLine": 2,
-        "endColumn": 25
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import foo.",
-      "file": "test/samples/import/input.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 25
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import/input.js",
-      "region": {
-        "startLine": 2,
-        "endColumn": 25
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import-as/expected.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 32
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import-as/input.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 32
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import foo.",
-      "file": "test/samples/import-attributes/expected.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 47
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import-attributes/expected.js",
-      "region": {
-        "startLine": 2,
-        "endColumn": 63
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import foo.",
-      "file": "test/samples/import-attributes/input.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 45
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import bar.",
-      "file": "test/samples/import-attributes/input.js",
-      "region": {
-        "startLine": 2,
-        "endColumn": 63
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused imports a, b, d.",
-      "file": "test/samples/import-default-and-named/expected.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 34
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused imports a, b, d.",
-      "file": "test/samples/import-default-and-named/input.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 34
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused imports a, b.",
-      "file": "test/samples/import-default-and-namespace/expected.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 27
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused imports a, b.",
-      "file": "test/samples/import-default-and-namespace/input.js",
-      "region": {
-        "startLine": 1,
-        "endColumn": 27
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused imports abc, bcd, cde, def, efg, fgh, ghi, hij, ijk, jkl, klm, lmn, mno, nop, opq.",
-      "file": "test/samples/import-many/expected.js",
-      "region": {
-        "startLine": 1,
-        "endLine": 17,
-        "endColumn": 12
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused imports abc, bcd, cde, def, efg, fgh, ghi, hij, ijk, jkl, klm, lmn, mno, nop, opq.",
-      "file": "test/samples/import-many/input.js",
-      "region": {
-        "startLine": 1,
-        "endLine": 17,
-        "endColumn": 12
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/inserted-parameter/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/inserted-parameter/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/inserted-parameters/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/inserted-parameters/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused class Foo.",
-      "file": "test/samples/jsdoc-indentation/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused class Foo.",
-      "file": "test/samples/jsdoc-indentation/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/meta-property/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/meta-property/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 10,
-        "endColumn": 13
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj1.",
-      "file": "test/samples/object-format/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj2.",
-      "file": "test/samples/object-format/expected.js",
-      "region": {
-        "startLine": 9,
-        "startColumn": 7,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj1.",
-      "file": "test/samples/object-format/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj2.",
-      "file": "test/samples/object-format/input.js",
-      "region": {
-        "startLine": 9,
-        "startColumn": 7,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable a.",
-      "file": "test/samples/string-literal/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable b.",
-      "file": "test/samples/string-literal/expected.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable c.",
-      "file": "test/samples/string-literal/expected.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d.",
-      "file": "test/samples/string-literal/expected.js",
-      "region": {
-        "startLine": 4,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable e.",
-      "file": "test/samples/string-literal/expected.js",
-      "region": {
-        "startLine": 5,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable f.",
-      "file": "test/samples/string-literal/expected.js",
-      "region": {
-        "startLine": 7,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable a.",
-      "file": "test/samples/string-literal/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable b.",
-      "file": "test/samples/string-literal/input.js",
-      "region": {
-        "startLine": 2,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable c.",
-      "file": "test/samples/string-literal/input.js",
-      "region": {
-        "startLine": 3,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable d.",
-      "file": "test/samples/string-literal/input.js",
-      "region": {
-        "startLine": 4,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable e.",
-      "file": "test/samples/string-literal/input.js",
-      "region": {
-        "startLine": 5,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable f.",
-      "file": "test/samples/string-literal/input.js",
-      "region": {
-        "startLine": 7,
-        "startColumn": 5,
-        "endColumn": 6
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable u.",
-      "file": "test/samples/ts-decorators-class/expected.ts",
-      "region": {
-        "startLine": 17,
-        "startColumn": 7,
-        "endColumn": 8
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable c.",
-      "file": "test/samples/ts-decorators-class/expected.ts",
-      "region": {
-        "startLine": 18,
-        "startColumn": 7,
-        "endColumn": 8
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable t.",
-      "file": "test/samples/ts-decorators-class/expected.ts",
-      "region": {
-        "startLine": 19,
-        "startColumn": 7,
-        "endColumn": 8
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable u.",
-      "file": "test/samples/ts-decorators-class/input.ts",
-      "region": {
-        "startLine": 17,
-        "startColumn": 7,
-        "endColumn": 8
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable c.",
-      "file": "test/samples/ts-decorators-class/input.ts",
-      "region": {
-        "startLine": 18,
-        "startColumn": 7,
-        "endColumn": 8
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable t.",
-      "file": "test/samples/ts-decorators-class/input.ts",
-      "region": {
-        "startLine": 19,
-        "startColumn": 7,
-        "endColumn": 8
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import baz.",
-      "file": "test/samples/ts-import-type/expected.ts",
-      "region": {
-        "startLine": 1,
-        "endColumn": 29
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable foo.",
-      "file": "test/samples/ts-import-type/expected.ts",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable bar.",
-      "file": "test/samples/ts-import-type/expected.ts",
-      "region": {
-        "startLine": 4,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import baz.",
-      "file": "test/samples/ts-import-type/input.ts",
-      "region": {
-        "startLine": 1,
-        "endColumn": 29
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable foo.",
-      "file": "test/samples/ts-import-type/input.ts",
-      "region": {
-        "startLine": 3,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable bar.",
-      "file": "test/samples/ts-import-type/input.ts",
-      "region": {
-        "startLine": 4,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import C.",
-      "file": "test/samples/ts-typed-imports/expected.ts",
-      "region": {
-        "startLine": 3,
-        "endColumn": 33
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused import C.",
-      "file": "test/samples/ts-typed-imports/input.ts",
-      "region": {
-        "startLine": 3,
-        "endColumn": 33
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj.",
-      "file": "test/samples/var-declaration/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj2.",
-      "file": "test/samples/var-declaration/expected.js",
-      "region": {
-        "startLine": 30,
-        "startColumn": 7,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj.",
-      "file": "test/samples/var-declaration/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 7,
-        "endColumn": 10
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused variable obj2.",
-      "file": "test/samples/var-declaration/input.js",
-      "region": {
-        "startLine": 30,
-        "startColumn": 7,
-        "endColumn": 11
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/yield/expected.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 11,
-        "endColumn": 14
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function bar.",
-      "file": "test/samples/yield/expected.js",
-      "region": {
-        "startLine": 5,
-        "startColumn": 11,
-        "endColumn": 14
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function foo.",
-      "file": "test/samples/yield/input.js",
-      "region": {
-        "startLine": 1,
-        "startColumn": 11,
-        "endColumn": 14
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-local-variable",
-      "rule_index": 108,
-      "level": "warning",
-      "message": "Unused function bar.",
-      "file": "test/samples/yield/input.js",
-      "region": {
-        "startLine": 5,
-        "startColumn": 11,
-        "endColumn": 14
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
-      "rule_id": "js/unused-loop-variable",
-      "rule_index": 122,
-      "level": "warning",
-      "message": "For loop variable skip is not used in the loop body.\nFor loop variable parse is not used in the loop body.\nFor loop variable skipMap is not used in the loop body.",
-      "file": "test/esrap.test.js",
-      "region": {
-        "startLine": 102,
-        "startColumn": 7,
-        "endColumn": 63
-      },
-      "kind": "notApplicable",
-      "properties": {}
-    },
-    {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to true.",
       "file": "test/samples/arrow-function-needs-braces/expected.js",
@@ -1541,7 +22,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to true.",
       "file": "test/samples/arrow-function-needs-braces/expected.js",
@@ -1555,7 +36,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to true.",
       "file": "test/samples/arrow-function-needs-braces/input.js",
@@ -1569,7 +50,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to true.",
       "file": "test/samples/arrow-function-needs-braces/input.js",
@@ -1583,7 +64,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This logical 'and' expression can be replaced with a comma expression.",
       "file": "test/samples/large-file/expected.js",
@@ -1598,7 +79,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to false.",
       "file": "test/samples/large-file/expected.js",
@@ -1612,7 +93,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to false.",
       "file": "test/samples/large-file/expected.js",
@@ -1626,7 +107,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This negation always evaluates to true.",
       "file": "test/samples/large-file/expected.js",
@@ -1640,7 +121,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This logical 'and' expression can be replaced with a comma expression.",
       "file": "test/samples/large-file/input.js",
@@ -1655,7 +136,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to false.",
       "file": "test/samples/large-file/input.js",
@@ -1669,7 +150,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This expression always evaluates to false.",
       "file": "test/samples/large-file/input.js",
@@ -1683,7 +164,7 @@
     },
     {
       "rule_id": "js/trivial-conditional",
-      "rule_index": 126,
+      "rule_index": 106,
       "level": "warning",
       "message": "This negation always evaluates to true.",
       "file": "test/samples/large-file/input.js",
@@ -1697,7 +178,7 @@
     },
     {
       "rule_id": "js/unreachable-statement",
-      "rule_index": 131,
+      "rule_index": 113,
       "level": "warning",
       "message": "This statement is unreachable.",
       "file": "test/samples/empty-block/expected.js",
@@ -1711,7 +192,7 @@
     },
     {
       "rule_id": "js/unreachable-statement",
-      "rule_index": 131,
+      "rule_index": 113,
       "level": "warning",
       "message": "This statement is unreachable.",
       "file": "test/samples/empty-block/input.js",
@@ -1725,7 +206,7 @@
     },
     {
       "rule_id": "js/unreachable-statement",
-      "rule_index": 131,
+      "rule_index": 113,
       "level": "warning",
       "message": "This statement is unreachable.",
       "file": "test/samples/empty-body/expected.js",
@@ -1738,7 +219,7 @@
     },
     {
       "rule_id": "js/unreachable-statement",
-      "rule_index": 131,
+      "rule_index": 113,
       "level": "warning",
       "message": "This statement is unreachable.",
       "file": "test/samples/empty-body/input.js",
@@ -1750,8 +231,22 @@
       "properties": {}
     },
     {
+      "rule_id": "js/unused-loop-variable",
+      "rule_index": 114,
+      "level": "warning",
+      "message": "For loop variable skip is not used in the loop body.\nFor loop variable parse is not used in the loop body.\nFor loop variable skipMap is not used in the loop body.",
+      "file": "test/esrap.test.js",
+      "region": {
+        "startLine": 102,
+        "startColumn": 7,
+        "endColumn": 63
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
       "rule_id": "js/with-statement",
-      "rule_index": 135,
+      "rule_index": 128,
       "level": "warning",
       "message": "Do not use 'with'.",
       "file": "test/samples/with/expected.js",
@@ -1764,7 +259,7 @@
     },
     {
       "rule_id": "js/illegal-invocation",
-      "rule_index": 147,
+      "rule_index": 133,
       "level": "warning",
       "message": "Illegal invocation of [a constructor](1) as a function.",
       "file": "test/samples/ts-decorators-class/expected.ts",
@@ -1778,7 +273,7 @@
     },
     {
       "rule_id": "js/illegal-invocation",
-      "rule_index": 147,
+      "rule_index": 133,
       "level": "warning",
       "message": "Illegal invocation of [a constructor](1) as a function.",
       "file": "test/samples/ts-decorators-class/expected.ts",
@@ -1792,7 +287,7 @@
     },
     {
       "rule_id": "js/illegal-invocation",
-      "rule_index": 147,
+      "rule_index": 133,
       "level": "warning",
       "message": "Illegal invocation of [a constructor](1) as a function.",
       "file": "test/samples/ts-decorators-class/expected.ts",
@@ -1806,7 +301,7 @@
     },
     {
       "rule_id": "js/illegal-invocation",
-      "rule_index": 147,
+      "rule_index": 133,
       "level": "warning",
       "message": "Illegal invocation of [a constructor](1) as a function.",
       "file": "test/samples/ts-decorators-class/input.ts",
@@ -1820,7 +315,7 @@
     },
     {
       "rule_id": "js/illegal-invocation",
-      "rule_index": 147,
+      "rule_index": 133,
       "level": "warning",
       "message": "Illegal invocation of [a constructor](1) as a function.",
       "file": "test/samples/ts-decorators-class/input.ts",
@@ -1834,7 +329,7 @@
     },
     {
       "rule_id": "js/illegal-invocation",
-      "rule_index": 147,
+      "rule_index": 133,
       "level": "warning",
       "message": "Illegal invocation of [a constructor](1) as a function.",
       "file": "test/samples/ts-decorators-class/input.ts",
@@ -1842,13 +337,1518 @@
         "startLine": 14,
         "startColumn": 2,
         "endColumn": 33
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import Context.",
+      "file": "src/languages/ts/index.js",
+      "region": {
+        "startLine": 4,
+        "endColumn": 33
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable parserName.",
+      "file": "test/esrap.test.js",
+      "region": {
+        "startLine": 102,
+        "startColumn": 14,
+        "endColumn": 24
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable skip.",
+      "file": "test/esrap.test.js",
+      "region": {
+        "startLine": 102,
+        "startColumn": 28,
+        "endColumn": 32
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable parse.",
+      "file": "test/esrap.test.js",
+      "region": {
+        "startLine": 102,
+        "startColumn": 34,
+        "endColumn": 39
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable skipMap.",
+      "file": "test/esrap.test.js",
+      "region": {
+        "startLine": 102,
+        "startColumn": 53,
+        "endColumn": 60
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable a.",
+      "file": "test/samples/arrow-function-needs-braces/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable b.",
+      "file": "test/samples/arrow-function-needs-braces/expected.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable c.",
+      "file": "test/samples/arrow-function-needs-braces/expected.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable a.",
+      "file": "test/samples/arrow-function-needs-braces/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable b.",
+      "file": "test/samples/arrow-function-needs-braces/input.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable c.",
+      "file": "test/samples/arrow-function-needs-braces/input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused class Foo.",
+      "file": "test/samples/class-property/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused class Foo.",
+      "file": "test/samples/class-property/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused class Foo.",
+      "file": "test/samples/class-static-block/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused class Foo.",
+      "file": "test/samples/class-static-block/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj.",
+      "file": "test/samples/comment-block/expected.js",
+      "region": {
+        "startLine": 7,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj.",
+      "file": "test/samples/comment-block/input.js",
+      "region": {
+        "startLine": 7,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj.",
+      "file": "test/samples/comment-inline/expected.js",
+      "region": {
+        "startLine": 7,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function bar.",
+      "file": "test/samples/comment-inline/expected.js",
+      "region": {
+        "startLine": 12,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj.",
+      "file": "test/samples/comment-inline/input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function bar.",
+      "file": "test/samples/comment-inline/input.js",
+      "region": {
+        "startLine": 11,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import foo.",
+      "file": "test/samples/comment-inline-inserted/expected.js",
+      "region": {
+        "startLine": 5,
+        "endColumn": 32
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import foo.",
+      "file": "test/samples/comment-inline-inserted/input.js",
+      "region": {
+        "startLine": 5,
+        "endColumn": 32
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/comment-mixed-trailing/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/comment-mixed-trailing/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/comment-within-parentheses/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function bar.",
+      "file": "test/samples/comment-within-parentheses/expected.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/comment-within-parentheses/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function bar.",
+      "file": "test/samples/comment-within-parentheses/input.js",
+      "region": {
+        "startLine": 6,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/deconflict-let/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/deconflict-let/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable answer.",
+      "file": "test/samples/destructured-declaration/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 9,
+        "endColumn": 15
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable answer.",
+      "file": "test/samples/destructured-declaration/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 9,
+        "endColumn": 15
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function x.",
+      "file": "test/samples/empty-block/expected.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 10,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function x.",
+      "file": "test/samples/empty-block/input.js",
+      "region": {
+        "startLine": 5,
+        "startColumn": 10,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/function-declaration/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/function-declaration/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable object.",
+      "file": "test/samples/function-expression/expected.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 5,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable object.",
+      "file": "test/samples/function-expression/input.js",
+      "region": {
+        "startLine": 4,
+        "startColumn": 5,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import foo.",
+      "file": "test/samples/import/expected.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 25
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import/expected.js",
+      "region": {
+        "startLine": 2,
+        "endColumn": 25
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import foo.",
+      "file": "test/samples/import/input.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 25
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import/input.js",
+      "region": {
+        "startLine": 2,
+        "endColumn": 25
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import-as/expected.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 32
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import-as/input.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 32
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import foo.",
+      "file": "test/samples/import-attributes/expected.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 47
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import-attributes/expected.js",
+      "region": {
+        "startLine": 2,
+        "endColumn": 63
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import foo.",
+      "file": "test/samples/import-attributes/input.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 45
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import bar.",
+      "file": "test/samples/import-attributes/input.js",
+      "region": {
+        "startLine": 2,
+        "endColumn": 63
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused imports a, b, d.",
+      "file": "test/samples/import-default-and-named/expected.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 34
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused imports a, b, d.",
+      "file": "test/samples/import-default-and-named/input.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 34
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused imports a, b.",
+      "file": "test/samples/import-default-and-namespace/expected.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 27
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused imports a, b.",
+      "file": "test/samples/import-default-and-namespace/input.js",
+      "region": {
+        "startLine": 1,
+        "endColumn": 27
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused imports abc, bcd, cde, def, efg, fgh, ghi, hij, ijk, jkl, klm, lmn, mno, nop, opq.",
+      "file": "test/samples/import-many/expected.js",
+      "region": {
+        "startLine": 1,
+        "endLine": 17,
+        "endColumn": 12
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused imports abc, bcd, cde, def, efg, fgh, ghi, hij, ijk, jkl, klm, lmn, mno, nop, opq.",
+      "file": "test/samples/import-many/input.js",
+      "region": {
+        "startLine": 1,
+        "endLine": 17,
+        "endColumn": 12
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/inserted-parameter/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/inserted-parameter/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/inserted-parameters/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/inserted-parameters/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused class Foo.",
+      "file": "test/samples/jsdoc-indentation/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused class Foo.",
+      "file": "test/samples/jsdoc-indentation/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/meta-property/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/meta-property/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 10,
+        "endColumn": 13
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj1.",
+      "file": "test/samples/object-format/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj2.",
+      "file": "test/samples/object-format/expected.js",
+      "region": {
+        "startLine": 9,
+        "startColumn": 7,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj1.",
+      "file": "test/samples/object-format/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj2.",
+      "file": "test/samples/object-format/input.js",
+      "region": {
+        "startLine": 9,
+        "startColumn": 7,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable a.",
+      "file": "test/samples/string-literal/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable b.",
+      "file": "test/samples/string-literal/expected.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable c.",
+      "file": "test/samples/string-literal/expected.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d.",
+      "file": "test/samples/string-literal/expected.js",
+      "region": {
+        "startLine": 4,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable e.",
+      "file": "test/samples/string-literal/expected.js",
+      "region": {
+        "startLine": 5,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable f.",
+      "file": "test/samples/string-literal/expected.js",
+      "region": {
+        "startLine": 7,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable a.",
+      "file": "test/samples/string-literal/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable b.",
+      "file": "test/samples/string-literal/input.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable c.",
+      "file": "test/samples/string-literal/input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable d.",
+      "file": "test/samples/string-literal/input.js",
+      "region": {
+        "startLine": 4,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable e.",
+      "file": "test/samples/string-literal/input.js",
+      "region": {
+        "startLine": 5,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable f.",
+      "file": "test/samples/string-literal/input.js",
+      "region": {
+        "startLine": 7,
+        "startColumn": 5,
+        "endColumn": 6
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable u.",
+      "file": "test/samples/ts-decorators-class/expected.ts",
+      "region": {
+        "startLine": 17,
+        "startColumn": 7,
+        "endColumn": 8
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable c.",
+      "file": "test/samples/ts-decorators-class/expected.ts",
+      "region": {
+        "startLine": 18,
+        "startColumn": 7,
+        "endColumn": 8
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable t.",
+      "file": "test/samples/ts-decorators-class/expected.ts",
+      "region": {
+        "startLine": 19,
+        "startColumn": 7,
+        "endColumn": 8
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable u.",
+      "file": "test/samples/ts-decorators-class/input.ts",
+      "region": {
+        "startLine": 17,
+        "startColumn": 7,
+        "endColumn": 8
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable c.",
+      "file": "test/samples/ts-decorators-class/input.ts",
+      "region": {
+        "startLine": 18,
+        "startColumn": 7,
+        "endColumn": 8
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable t.",
+      "file": "test/samples/ts-decorators-class/input.ts",
+      "region": {
+        "startLine": 19,
+        "startColumn": 7,
+        "endColumn": 8
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import baz.",
+      "file": "test/samples/ts-import-type/expected.ts",
+      "region": {
+        "startLine": 1,
+        "endColumn": 29
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable foo.",
+      "file": "test/samples/ts-import-type/expected.ts",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable bar.",
+      "file": "test/samples/ts-import-type/expected.ts",
+      "region": {
+        "startLine": 4,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import baz.",
+      "file": "test/samples/ts-import-type/input.ts",
+      "region": {
+        "startLine": 1,
+        "endColumn": 29
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable foo.",
+      "file": "test/samples/ts-import-type/input.ts",
+      "region": {
+        "startLine": 3,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable bar.",
+      "file": "test/samples/ts-import-type/input.ts",
+      "region": {
+        "startLine": 4,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import C.",
+      "file": "test/samples/ts-typed-imports/expected.ts",
+      "region": {
+        "startLine": 3,
+        "endColumn": 33
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused import C.",
+      "file": "test/samples/ts-typed-imports/input.ts",
+      "region": {
+        "startLine": 3,
+        "endColumn": 33
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj.",
+      "file": "test/samples/var-declaration/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj2.",
+      "file": "test/samples/var-declaration/expected.js",
+      "region": {
+        "startLine": 30,
+        "startColumn": 7,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj.",
+      "file": "test/samples/var-declaration/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 7,
+        "endColumn": 10
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused variable obj2.",
+      "file": "test/samples/var-declaration/input.js",
+      "region": {
+        "startLine": 30,
+        "startColumn": 7,
+        "endColumn": 11
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/yield/expected.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 11,
+        "endColumn": 14
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function bar.",
+      "file": "test/samples/yield/expected.js",
+      "region": {
+        "startLine": 5,
+        "startColumn": 11,
+        "endColumn": 14
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function foo.",
+      "file": "test/samples/yield/input.js",
+      "region": {
+        "startLine": 1,
+        "startColumn": 11,
+        "endColumn": 14
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/unused-local-variable",
+      "rule_index": 163,
+      "level": "warning",
+      "message": "Unused function bar.",
+      "file": "test/samples/yield/input.js",
+      "region": {
+        "startLine": 5,
+        "startColumn": 11,
+        "endColumn": 14
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/use-before-declaration",
+      "rule_index": 164,
+      "level": "warning",
+      "message": "Variable 'a' is used before its [declaration](1).",
+      "file": "test/samples/var-declaration/expected.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 2,
+        "endColumn": 3
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/use-before-declaration",
+      "rule_index": 164,
+      "level": "warning",
+      "message": "Variable 'b' is used before its [declaration](1).",
+      "file": "test/samples/var-declaration/expected.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 2,
+        "endColumn": 3
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/use-before-declaration",
+      "rule_index": 164,
+      "level": "warning",
+      "message": "Variable 'a' is used before its [declaration](1).",
+      "file": "test/samples/var-declaration/input.js",
+      "region": {
+        "startLine": 2,
+        "startColumn": 2,
+        "endColumn": 3
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/use-before-declaration",
+      "rule_index": 164,
+      "level": "warning",
+      "message": "Variable 'b' is used before its [declaration](1).",
+      "file": "test/samples/var-declaration/input.js",
+      "region": {
+        "startLine": 3,
+        "startColumn": 2,
+        "endColumn": 3
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/useless-assignment-to-local",
+      "rule_index": 171,
+      "level": "warning",
+      "message": "The value assigned to a here is unused.",
+      "file": "test/samples/var-declaration/expected.js",
+      "region": {
+        "startLine": 58,
+        "startColumn": 2,
+        "endColumn": 7
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/useless-assignment-to-local",
+      "rule_index": 171,
+      "level": "warning",
+      "message": "The value assigned to b here is unused.",
+      "file": "test/samples/var-declaration/expected.js",
+      "region": {
+        "startLine": 59,
+        "startColumn": 2,
+        "endColumn": 7
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/useless-assignment-to-local",
+      "rule_index": 171,
+      "level": "warning",
+      "message": "The value assigned to a here is unused.",
+      "file": "test/samples/var-declaration/input.js",
+      "region": {
+        "startLine": 58,
+        "startColumn": 2,
+        "endColumn": 7
+      },
+      "kind": "notApplicable",
+      "properties": {}
+    },
+    {
+      "rule_id": "js/useless-assignment-to-local",
+      "rule_index": 171,
+      "level": "warning",
+      "message": "The value assigned to b here is unused.",
+      "file": "test/samples/var-declaration/input.js",
+      "region": {
+        "startLine": 59,
+        "startColumn": 2,
+        "endColumn": 7
       },
       "kind": "notApplicable",
       "properties": {}
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/arrow-function-as-statement/expected.js",
@@ -1861,7 +1861,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/arrow-function-as-statement/input.js",
@@ -1874,7 +1874,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/arrow-function-parenthesized/expected.js",
@@ -1888,7 +1888,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/arrow-function-parenthesized/input.js",
@@ -1902,7 +1902,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/chain-expressions/expected.js",
@@ -1915,7 +1915,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/chain-expressions/input.js",
@@ -1928,7 +1928,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/function-declaration/expected.js",
@@ -1942,7 +1942,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/function-declaration/input.js",
@@ -1956,7 +1956,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/function-expression/expected.js",
@@ -1970,7 +1970,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/function-expression/input.js",
@@ -1984,7 +1984,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/logical-expression/expected.js",
@@ -1998,7 +1998,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/logical-expression/expected.js",
@@ -2012,7 +2012,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/logical-expression/input.js",
@@ -2026,7 +2026,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/logical-expression/input.js",
@@ -2040,7 +2040,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/object-expressions/expected.js",
@@ -2054,7 +2054,7 @@
     },
     {
       "rule_id": "js/useless-expression",
-      "rule_index": 162,
+      "rule_index": 191,
       "level": "warning",
       "message": "This expression has no effect.",
       "file": "test/samples/object-expressions/input.js",
